@@ -1,7 +1,7 @@
 import React from "react";
-import SelectedAttributes from "../../Attributes/SelectedAttributes";
+import SelectedAttributes from "../../attributes/SelectedAttributes";
 import CartProductInteraction from "../../CartProductInteraction";
-import CartPricing from "../../../routes/Cart/CartPricing";
+import CartPricing from "../../../routes/cart/CartPricing";
 
 export default class CartOverlayItem extends React.Component {
   constructor(props) {
